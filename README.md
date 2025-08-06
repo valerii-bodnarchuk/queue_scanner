@@ -264,4 +264,4 @@ MIT License - feel free to use this project for learning and commercial purposes
 
 **Made by Valerii** – Full-Stack Engineer, Builder of Intelligent Systems
 
-🔗 [Portfolio](https://valerii.dev) | 💼 [LinkedIn](https://linkedin.com/in/valerii) | 🐦 [Twitter](https://twitter.com/valerii_dev)
+[LinkedIn](https://www.linkedin.com/in/valerii-bodnarchuk)
